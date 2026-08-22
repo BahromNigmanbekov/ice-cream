@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #1b1b64;
+  --paper: #f8f7f4;
+  --line: #e2e0da;
+  --smooth: cubic-bezier(0.65, 0.02, 0.16, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Inter Tight Variable", "Inter Tight", ui-sans-serif, system-ui,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* ---------- display typography ---------- */
+.display {
+  font-family: "Archivo Variable", Archivo, Impact, sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.84;
+  letter-spacing: -0.02em;
+}
+
+.display-tight {
+  font-stretch: 76%;
+}
+
+.display-wide {
+  font-stretch: 112%;
+  letter-spacing: -0.03em;
+}
+
+/* ---------- reveal ---------- */
+.reveal-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+.reveal-word > span {
+  display: inline-block;
+  will-change: transform;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+/* ---------- badge with offset shadow ---------- */
+.badge-stack {
+  position: relative;
+  display: inline-block;
+}
+.badge-stack .badge-shadow {
+  position: absolute;
+  inset: 0;
+  color: #ffd93d;
+  transform: translate(7px, 7px);
+  z-index: 0;
+}
+.badge-stack .badge-face {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- marquee ---------- */
+.marquee-track {
+  display: flex;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+/* ---------- utilities ---------- */
+.edge {
+  padding-left: clamp(20px, 4vw, 64px);
+  padding-right: clamp(20px, 4vw, 64px);
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .fade-up {
+    opacity: 1;
+    transform: none;
+  }
+}
