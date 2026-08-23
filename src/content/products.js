@@ -88,6 +88,16 @@ export const products = [
     "image": "/images/products/passion-fruit.webp",
     "short": "marakuya",
     "description": "Ichidagi sariq sous va qora urug‘lar — passion fruit pulpasi."
+  },
+  {
+    "id": "ice-cream-five",
+    "slug": "ice-cream-five",
+    "name": "ICe cream five",
+    "category": "muzqaymoq",
+    "accent": "#cfead0",
+    "image": "/images/products/ice-cream-five.webp",
+    "short": "",
+    "description": "f"
   }
 ];
 
