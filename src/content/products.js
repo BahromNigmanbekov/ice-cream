@@ -84,7 +84,7 @@ export const products = [
     "slug": "passion-fruit",
     "name": "Passion Fruit",
     "category": "muzqaymoq",
-    "accent": "#ffe1a8",
+    "accent": "#f9c9d4",
     "image": "/images/products/passion-fruit.webp",
     "short": "marakuya",
     "description": "Ichidagi sariq sous va qora urug‘lar — passion fruit pulpasi."
